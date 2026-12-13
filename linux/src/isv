@@ -16,9 +16,9 @@ xkb_symbols "latin" {
     key <AE11> { [ U2212, U005F ] };            // − _
     key <AE12> { [ U003d, U002b, U2260, U00b1 ] }; // = + ≠ ±
 
-    key <AD01> { [ U0071, U0051, U015b, U015a ] }; // q Q ś Ś
-    key <AD02> { [ U0077, U0057, U0119, U0118 ] }; // w W ę Ę
-    key <AD03> { [ U0065, U0045, U011b, U011a ] }; // e E ě Ě
+    key <AD01> { [ U010d, U010c, U0071, U0051 ] }; // č Č q Q
+    key <AD02> { [ U0161, U0160, U0077, U0057 ] }; // š Š w W
+    key <AD03> { [ U0065, U0045, U0119, U0118 ] }; // e E ę Ę
     key <AD04> { [ U0072, U0052, U0155, U0154 ] }; // r R ŕ Ŕ
     key <AD05> { [ U0074, U0054, U0165, U0164 ] }; // t T ť Ť
     key <AD06> { [ U0079, U0059, U00f9, U00d9 ] }; // y Y ù Ù
@@ -30,7 +30,7 @@ xkb_symbols "latin" {
     key <AD12> { [ U005d, U007d, U0159, U0158 ] }; // ] } ř Ř
     key <BKSL> { [ U005c, U007c, U1e59, U1e58 ] }; // \ | ṙ Ṙ
     key <AC01> { [ U0061, U0041, U00e5, U00c5 ] }; // a A å Å
-    key <AC02> { [ U0073, U0053, U0161, U0160 ] }; // s S š Š
+    key <AC02> { [ U0073, U0053, U015b, U015a ] }; // s S ś Ś
     key <AC03> { [ U0064, U0044, U010f, U010e ] }; // d D ď Ď
     key <AC04> { [ U0066, U0046, U0111, U0110 ] }; // f F đ Đ
     key <AC05> { [ U0067, U0047, U011f, U011e ] }; // g G ğ Ğ
@@ -40,8 +40,8 @@ xkb_symbols "latin" {
     key <AC09> { [ U006c, U004c, U013a, U0139 ] }; // l L ĺ Ĺ
     key <AC10> { [ U003b, U003a, U013e, U013d ] }; // ; : ľ Ľ
     key <AC11> { [ U0027, U0022, U0103, U0102 ] }; // ' " ă Ă
-    key <AB01> { [ U007a, U005a, U017e, U017d ] }; // z Z ž Ž
-    key <AB02> { [ U0078, U0058, U017a, U0179 ] }; // x X ź Ź
+    key <AB01> { [ U007a, U005a, U017a, U0179 ] }; // z Z ź Ź
+    key <AB02> { [ U017e, U017d, U0078, U0058 ] }; // ž Ž x X
     key <AB03> { [ U0063, U0043, U010d, U010c ] }; // c C č Č
     key <AB04> { [ U0076, U0056, U0107, U0106 ] }; // v V ć Ć
     key <AB05> { [ U0062, U0042, U0148, U0147 ] }; // b B ň Ň
@@ -51,7 +51,7 @@ xkb_symbols "latin" {
     key <AB09> { [ U002e, U003e, U00e8, U00c8 ] }; // . > è È
     key <AB10> { [ U002f, U003f, U0131 ] };         // / ? ı
 
-    key <LSGT> { [ U002f, U007c ] };                // / |
+    key <LSGT> { [ U011b, U011a, U002f, U007c ] }; // ě Ě / |
 
     include "level3(ralt_switch)"
 };
